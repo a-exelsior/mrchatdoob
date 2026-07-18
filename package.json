@@ -1,0 +1,14 @@
+{
+  "name": "public-chat-sms",
+  "version": "1.0.0",
+  "description": "Public chat with SMS sending",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "socket.io": "^4.8.3",
+    "twilio": "^4.23.0"
+  }
+}
